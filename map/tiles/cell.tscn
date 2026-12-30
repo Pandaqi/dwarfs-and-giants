@@ -4,8 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://ddld468nlfj7f" path="res://map/tiles/grid-tiles-spritesheet.png" id="2_4jtl7"]
 [ext_resource type="PackedScene" uid="uid://dmxoknijp6v2j" path="res://map/characters/character.tscn" id="3_2csrv"]
 [ext_resource type="Texture2D" uid="uid://cc6blvx0jhm7p" path="res://map/tiles/signs-spritesheet.png" id="4_4jtl7"]
-[ext_resource type="AudioStream" uid="uid://cch0wwwcrfh4u" path="res://puzzle-framework/game/sfx/lock-unlock.ogg" id="5_vj45x"]
-[ext_resource type="AudioStream" uid="uid://d3v8u25xskc3a" path="res://puzzle-framework/game/sfx/error.ogg" id="6_i6nvy"]
+[ext_resource type="AudioStream" uid="uid://cch0wwwcrfh4u" path="res://puzzle-framework/audio/sfx/lock-unlock.ogg" id="5_vj45x"]
+[ext_resource type="AudioStream" uid="uid://d3v8u25xskc3a" path="res://puzzle-framework/audio/sfx/error.ogg" id="6_i6nvy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2wr8m"]
 size = Vector2(222, 222)

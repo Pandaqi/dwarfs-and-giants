@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="PuzzleDifficulty" format=3 uid="uid://rj58s4jxh5e2"]
 
-[ext_resource type="Script" uid="uid://7a03fervi8xj" path="res://puzzle-framework/puzzle_difficulty.gd" id="1_ga4ob"]
-[ext_resource type="Script" uid="uid://dbnf0revlghrs" path="res://puzzle-framework/tutorial/puzzle_tutorial_stage.gd" id="2_w63go"]
+[ext_resource type="Script" uid="uid://7a03fervi8xj" path="res://puzzle-framework/core/puzzle_difficulty.gd" id="1_ga4ob"]
+[ext_resource type="Script" uid="uid://dbnf0revlghrs" path="res://puzzle-framework/parts/tutorial/puzzle_tutorial_stage.gd" id="2_w63go"]
 [ext_resource type="AudioStream" uid="uid://80bsupj2mb3j" path="res://ui/tutorial/diff-hard.ogg" id="3_jlsko"]
 [ext_resource type="Texture2D" uid="uid://uonjjpfkc2c4" path="res://ui/tutorial/tutorial-diff-hard.png" id="4_jlsko"]
 

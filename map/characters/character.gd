@@ -4,7 +4,7 @@ class_name Character
 @export var sprite_container : Node2D
 @export var sprite : Sprite2D
 @export var sprite_shadow : Sprite2D
-@export var squasher_stretcher : SquasherStretcher
+@export var squasher_stretcher : PuzzleSquasherStretcher
 @export var anim_player : AnimationPlayer
 @export var label_number : Label
 
