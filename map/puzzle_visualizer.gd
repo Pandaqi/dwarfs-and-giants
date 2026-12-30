@@ -33,7 +33,7 @@ func visualize() -> void:
 	cam.set_target(Rect2(Vector2.ZERO, gen.grid.size * cell_size))
 	
 	commands = PuzzleCommands.new()
-	commands.prepare_for_play()
+	commands.prepare_for_play(self)
 	commands.set_solution(gen.solution)
 	commands.do_finished.connect(_on_commands_finished)
 	
